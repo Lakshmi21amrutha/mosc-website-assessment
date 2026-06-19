@@ -1,0 +1,186 @@
+/* ===== CTA GROUP: pill + separate circle (matches design) ===== */
+.cta-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-main);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-pill:hover { filter: brightness(1.04); }
+.btn-pill:active { transform: translateY(1px); }
+
+.btn-pill--primary {
+  background: var(--gradient-primary);
+  color: var(--white);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-pill--nav {
+  background: var(--gradient-primary);
+  color: #111;
+  box-shadow: var(--shadow-nav);
+  padding: 11px 26px;
+  font-size: 12px;
+}
+
+.btn-pill--outline {
+  background: transparent;
+  color: #333;
+  border: 1.5px solid #333;
+  box-shadow: none;
+}
+
+.btn-pill--outline:hover {
+  background: #333;
+  color: #fff;
+  filter: none;
+}
+
+.btn-pill--ghost {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow: none;
+}
+
+.btn-pill--ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+  filter: none;
+}
+
+.btn-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 50%;
+  font-size: 14px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+  flex-shrink: 0;
+}
+
+.btn-circle {
+  background: var(--gradient-circle);
+  color: #fff;
+  box-shadow: var(--shadow-circle);
+  border: none;
+}
+
+.btn-circle:hover { transform: scale(1.06); box-shadow: 0 8px 22px rgba(232,85,76,0.55); }
+.btn-circle:active { transform: translateY(1px); }
+
+.btn-circle--primary {
+  background: var(--gradient-circle);
+  color: #fff;
+  box-shadow: var(--shadow-circle);
+  border: none;
+}
+
+.btn-circle--nav {
+  background: var(--gradient-circle);
+  color: #fff;
+  box-shadow: var(--shadow-circle);
+  border: none;
+}
+
+.btn-circle--outline {
+  background: var(--gradient-circle);
+  color: #fff;
+  border: none;
+  box-shadow: var(--shadow-circle);
+}
+
+.btn-circle--outline:hover { transform: scale(1.06); box-shadow: 0 8px 22px rgba(232,85,76,0.55); }
+
+.btn-circle--ghost {
+  background: var(--gradient-circle);
+  color: #fff;
+  border: none;
+  box-shadow: var(--shadow-circle);
+}
+
+.btn-circle--ghost:hover { transform: scale(1.06); box-shadow: 0 8px 22px rgba(232,85,76,0.55); }
+
+/* Explore CTA — solid coral pill + separate circle (reference design) */
+.cta-group--explore {
+  gap: 8px;
+}
+
+.btn-pill--explore {
+  background: var(--coral);
+  color: var(--white);
+  box-shadow: none;
+  padding: 13px 30px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+
+.btn-pill--explore:hover {
+  background: var(--coral-dark);
+  filter: none;
+}
+
+.btn-circle--explore {
+  background: var(--gradient-circle);
+  color: #fff;
+  box-shadow: var(--shadow-circle);
+  border: none;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+}
+
+/* arrow icon for all circle buttons */
+.btn-circle .arrow-icon {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  fill: none;
+}
+
+/* Secondary actions */
+.load-more-btn {
+  border: 1px solid var(--border);
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #888;
+  letter-spacing: 0.5px;
+  transition: all 0.2s;
+}
+
+.load-more-btn:hover {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
+}
+
+.read-more {
+  font-size: 12px;
+  font-weight: 600;
+  color: #111;
+  letter-spacing: 0.3px;
+}
+
+.read-more:hover { color: var(--red); }
